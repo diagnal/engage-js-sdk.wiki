@@ -1,5 +1,3 @@
-# AdvertisementEventCreator
-
 ## Constructor
 
 Constructs the event creator using specified content id and advertisement id
