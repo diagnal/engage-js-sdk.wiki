@@ -27,7 +27,7 @@ EngageEvent creator for Content Download events
 
 ## Example
 
-### onDownloadStarted
+### onPlaybackStarted
 
 ```javascript
 ENGAGE
