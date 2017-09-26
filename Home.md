@@ -1,4 +1,4 @@
-## built-in events
+## ENGAGE Built-in events
 Engage SDK built-in Events gives you the ability to track events in your app that are most commonly used. For example, the content view event can be logged as follows:
 
 ```javascript
