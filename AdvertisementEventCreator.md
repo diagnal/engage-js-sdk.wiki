@@ -1,22 +1,25 @@
-## Constructor
+EngageEvent creator for Advertisement playback events
 
-Constructs the event creator using specified content id and advertisement id
-```javascript
-ENGAGE
-    .AdvertisementEventCreator(CONTENT_ID, ADVERTISEMENT_ID)
-```
+## Method Summary
 
-## Method
+| Method                      | Description
+| --------------------------- | -------------
+| `onAdPlaybackCompleted` | Creates EngageEvent representing playback complete event of the advertisement
+| `onAdPlaybackSkipped`       | Creates EngageEvent representing playback skip event of the advertisement
+| `onAdPlaybackStarted`      | Creates EngageEvent representing playback start event of the advertisement
+| `putAdDuration`        | Set the total duration of the advertisement being shown
+| `putAdProgress`      | Set the progress of the advertisement being shown
+| `putAdType`        | Set the type of the advertisement being shown
+
+## Example
 
 ### onAdPlaybackStarted
-
-Creates `EngageEvent` representing playback complete event of the advertisement
 
 ```javascript
 ENGAGE
     .onAdPlaybackStarted(CONTENT_ID, ADVERTISEMENT_ID)
-    .putAdType(TYPE_OF_THE_ADVERTISEMENT_BEING_SHOWN)
-    .putAdProgress(PROGRESS_OF_THE_ADVERTISEMENT_BEING_SHOWN)
-    .putAdDuration(TOTAL_DURATION_OF_THE_ADVERTISEMENT_BEING_SHOWN)
+    .putAdType(OPTIONAL_TYPE_OF_THE_ADVERTISEMENT_BEING_SHOWN)
+    .putAdProgress(OPTIONAL_PROGRESS_OF_THE_ADVERTISEMENT_BEING_SHOWN)
+    .putAdDuration(OPTIONAL_TOTAL_DURATION_OF_THE_ADVERTISEMENT_BEING_SHOWN)
     .track();
 ```
